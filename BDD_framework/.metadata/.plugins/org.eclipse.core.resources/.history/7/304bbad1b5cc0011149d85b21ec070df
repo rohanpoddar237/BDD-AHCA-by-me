@@ -1,0 +1,14 @@
+Feature: Login
+
+Scenario: Succesful login with valid Credentials
+Given  User Launch Chrome Browser
+When User opens URL " https://admin-demo.nopcommerce.com/login"
+And User enter Email as "admin@yourstore.com" and password as "admin"
+And Click on login
+Then Page Title should be " "
+When  User clcik on log out link
+Then page Title should be "Your store.login"
+And close browser
+
+
+

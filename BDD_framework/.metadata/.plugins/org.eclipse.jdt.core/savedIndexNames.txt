@@ -1,0 +1,8 @@
+INDEX VERSION 1.134+C:\Users\acer\eclipse-workspace\BDD_framework\.metadata\.plugins\org.eclipse.jdt.core
+3048040567.index
+4153047487.index
+614306143.index
+732428847.index
+4172988307.index
+1865797976.index
+2071604109.index
